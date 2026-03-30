@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project default="create_run_jar" name="Create Runnable Jar for Project PDFtoPDF3 with libraries in sub-folder">
+    <!--this file was created by Eclipse Runnable JAR Export Wizard-->
+    <!--ANT 1.7 is required                                        -->
+    <!--define folder properties-->
+    <property name="dir.buildfile" value="."/>
+    <property name="dir.workspace" value="${dir.buildfile}/../.."/>
+    <property name="dir.jarfile" value="T:/PDFtoPDF/Beta"/>
+    <target name="create_run_jar">
+        <delete file="${dir.jarfile}/PDFtoPDF.jar"/>
+        <jar destfile="${dir.jarfile}/PDFtoPDF.jar">
+            <manifest>
+                <attribute name="Main-Class" value="iTextDemo.PDFtoPDF"/>
+                <attribute name="Class-Path" value=". PDFtoPDF_lib/commons-collections4-4.1.jar PDFtoPDF_lib/commons-io-2.5.jar PDFtoPDF_lib/KSpreadsheet-3.2.0.jar PDFtoPDF_lib/poi-3.15.jar PDFtoPDF_lib/poi-excelant-3.15.jar PDFtoPDF_lib/poi-ooxml-3.15.jar PDFtoPDF_lib/poi-ooxml-schemas-3.15.jar PDFtoPDF_lib/poi-scratchpad-3.15.jar PDFtoPDF_lib/xmlbeans-2.3.0.jar PDFtoPDF_lib/commons-imaging-1.0-R1401825.jar PDFtoPDF_lib/aspose-barcode.jar PDFtoPDF_lib/commons-csv-1.5.jar PDFtoPDF_lib/json-20180813.jar PDFtoPDF_lib/jsoup-1.11.3.jar PDFtoPDF_lib/itext-pdfa-5.5.13.1.jar PDFtoPDF_lib/itext-xmlworker-5.5.13.1.jar PDFtoPDF_lib/itext-xtra-5.5.13.1.jar PDFtoPDF_lib/itextpdf-5.5.13.1.jar PDFtoPDF_lib/zxing-core-3.5.0.jar PDFtoPDF_lib/zxing-jai-imageio-core-1.4.0.jar PDFtoPDF_lib/zxing-javase-3.5.0.jar PDFtoPDF_lib/zxing-jcommander-1.82.jar PDFtoPDF_lib/commons-imaging-1.0.jar PDFtoPDF_lib/pdfbox-app-3.0.0.jar PDFtoPDF_lib/barcodes-8.0.3.jar PDFtoPDF_lib/okapibarcode-0.4.3.jar PDFtoPDF_lib/jai-imageio-core-1.4.0.jar PDFtoPDF_lib/jai-imageio-jpeg2000-1.4.0.jar PDFtoPDF_lib/jbig2-imageio-3.0.4.jar"/>
+            </manifest>
+            <fileset dir="${dir.buildfile}/bin"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/commons-collections4-4.1.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/commons-io-2.5.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/KSpreadsheet-3.2.0.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/poi-3.15.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/poi-excelant-3.15.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/poi-ooxml-3.15.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/poi-ooxml-schemas-3.15.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/poi-scratchpad-3.15.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/xmlbeans-2.3.0.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/commons-imaging-1.0-R1401825.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/aspose-barcode.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/commons-csv-1.5.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/json-20180813.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/jsoup-1.11.3.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/itext-pdfa-5.5.13.1.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/itext-xmlworker-5.5.13.1.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/itext-xtra-5.5.13.1.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/itextpdf-5.5.13.1.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/zxing-core-3.5.0.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/zxing-jai-imageio-core-1.4.0.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/zxing-javase-3.5.0.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/zxing-jcommander-1.82.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/commons-imaging-1.0.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/pdfbox-app-3.0.0.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/barcodes-8.0.3.jar"/>
+            <zipfileset excludes="META-INF/*.SF" src="${dir.buildfile}/lib/okapibarcode-0.4.3.jar"/>
+		</jar>
+        <delete dir="${dir.jarfile}/PDFtoPDF_lib"/>
+        <mkdir dir="${dir.jarfile}/PDFtoPDF_lib"/>
+        <copy file="${dir.buildfile}/lib/jai-imageio-core-1.4.0.jar" todir="${dir.jarfile}/PDFtoPDF_lib"/>
+        <copy file="${dir.buildfile}/lib/jai-imageio-jpeg2000-1.4.0.jar" todir="${dir.jarfile}/PDFtoPDF_lib"/>
+        <copy file="${dir.buildfile}/lib/jbig2-imageio-3.0.4.jar" todir="${dir.jarfile}/PDFtoPDF_lib"/>
+    </target>
+</project>
